@@ -1,0 +1,13 @@
+filename,expected,predicted,confidence,correct,error
+fire_bright_01.png,Fire,Fire,0.7462,True,
+fire_bright_02.png,Fire,Fire,0.6610,True,
+fire_dark_01.png,Fire,Fire,0.8364,True,
+fire_sunset_01.png,Fire,Fire,0.8353,True,
+smoke_gray_01.png,Fire,No Fire,0.5002,False,
+smoke_gray_02.png,Fire,Fire,0.5016,True,
+forest_clear_01.png,No Fire,No Fire,0.8126,True,
+forest_clear_02.png,No Fire,No Fire,0.7768,True,
+rainy_forest_01.png,No Fire,No Fire,0.6693,True,
+night_scene_01.png,No Fire,No Fire,0.5558,True,
+dry_grass_01.png,No Fire,Fire,0.5864,False,
+cloudy_hills_01.png,No Fire,No Fire,0.5627,True,

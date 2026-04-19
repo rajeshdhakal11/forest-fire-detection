@@ -1,0 +1,13 @@
+filename,expected_label,notes
+fire_bright_01.png,Fire,Bright orange/yellow fire-like palette
+fire_bright_02.png,Fire,High-intensity warm tones
+fire_dark_01.png,Fire,Low-light fire glow style
+fire_sunset_01.png,Fire,Sunset/fire mixed warm scene
+smoke_gray_01.png,Fire,Smoke-like gray cloud pattern
+smoke_gray_02.png,Fire,Dense smoke-like grayscale pattern
+forest_clear_01.png,No Fire,Healthy green forest-like scene
+forest_clear_02.png,No Fire,Green vegetation style scene
+rainy_forest_01.png,No Fire,Cool wet/rainy tones
+night_scene_01.png,No Fire,Night blue scene without fire tones
+dry_grass_01.png,No Fire,Dry land tones but no fire blobs
+cloudy_hills_01.png,No Fire,Cloudy landscape-like cool tones
